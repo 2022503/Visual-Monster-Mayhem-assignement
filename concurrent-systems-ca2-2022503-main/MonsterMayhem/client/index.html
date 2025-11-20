@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Monster Battle Arena</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🧟 Monster Battle Arena</h1>
+
+    <div class="panel">
+      <div class="lobby-controls">
+        <input type="text" id="game-id-input" placeholder="Enter Game ID" />
+        <button id="create-btn">Create Game</button>
+        <button id="join-btn">Join Game</button>
+      </div>
+
+      <div class="player-controls">
+        <label for="monster-select">Choose Monster:</label>
+        <select id="monster-select">
+          <option value="vampire">Vampire</option>
+          <option value="werewolf">Werewolf</option>
+          <option value="ghost">Ghost</option>
+        </select>
+
+        <label for="side-select">Your Side:</label>
+        <select id="side-select">
+          <option value="bottom">Bottom</option>
+          <option value="top">Top</option>
+        </select>
+      </div>
+
+      <div id="scoreboard">
+        Games Played: <span id="games-played">0</span> |
+        Wins: <span id="wins">0</span> |
+        Losses: <span id="losses">0</span>
+      </div>
+    </div>
+    
+    <div id="turn-indicator">Waiting for turn info...</div>
+
+    <table id="game-board"></table>
+
+    <div id="game-messages"></div>
+  </div>
+
+  <script src="client.js"></script>
+</body>
